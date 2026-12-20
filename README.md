@@ -6,6 +6,6 @@
 
 <p align="right">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,linux,sqlite&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,linux,windows,sqlite&theme=dark" />
   </a>
 </p>
